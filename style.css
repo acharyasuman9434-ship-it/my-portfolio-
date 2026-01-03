@@ -4,7 +4,7 @@
     --bg-secondary: #111113; 
     --text-primary: #ffffff;
     --text-secondary: #a0a0a0;
-    --accent-cyan: #00f2ea; 
+    --yellow: #FFCF25; 
     --accent-purple: #eebd0a; 
     --tv-bezel: #2a2a2a;
     --tv-shadow-out: rgba(0, 242, 234, 0.15);
@@ -745,3 +745,4 @@ footer { text-align: center; padding: 3rem 0; border-top: 1px solid #222; color:
     .about-grid { grid-template-columns: 1fr; }
     .timeline-graphic { display: none; }
 }
+
